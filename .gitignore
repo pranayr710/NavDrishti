@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild
+.cxx
+*.apk
+
+# Large on-device model files must NOT be committed.
+*.task
+*.litert
+*.bin
+app/src/main/assets/models/
